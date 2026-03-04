@@ -8,7 +8,7 @@ let phraseIndex = 0
 
 const start = () => {
   const audio = document.createElement('audio')
-  audio.src = '/music.mp3'
+  audio.src = 'music.mp3'
   audio.loop = true
   document.querySelector('.container').appendChild(audio)
   audio.style = 'visibility: hidden;'
@@ -24,7 +24,7 @@ const start = () => {
   document.querySelector('body').classList.add('colored-background')
 
   const danceImage = document.createElement('img')
-  danceImage.src = '/dance.gif'
+  danceImage.src = 'dance.gif'
   document.querySelector('.container').appendChild(danceImage)
 
   const phraseBox = document.createElement('p')
